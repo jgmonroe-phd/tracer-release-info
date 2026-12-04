@@ -20,7 +20,7 @@ uses `--catalog-only`; the complete staged publication is checked before upload.
 ## Approval source and published document
 
 Maintainers review `nexus-tracer-policy.json`. It contains the product, policy ID,
-and exact approved composition hashes. The entries cover the C06, C07, C08 and C09
+and exact approved composition hashes. The entries cover the C06, C07, C08, C09 and TRACER dev62/dev9
 development compositions for controlled live qualification and comparison. This approval is not a
 declaration of production acceptance, full capability parity, or native
 document-output quality.
@@ -34,7 +34,8 @@ document-output quality.
     "460bc22125a604941e10669af6deac2a1074d7fd49325385e67b92c292d88e88",
     "46514b0859ab75743fd5d2cd15281dd8777c2570fbea81b2bbf99d725cd8da73",
     "c56a2c9fa25343fd19d701b5cdfb62c1472cf06b2ee512ef021df6ad0f5d9009",
-    "01b655e7d5fe034eb4993d1ffff98200d033d15e55edb0c3811e1eb05b8d658e"
+    "01b655e7d5fe034eb4993d1ffff98200d033d15e55edb0c3811e1eb05b8d658e",
+    "9c35073f746d4674813a75c890eca6866d764b2c7891b610b6bf9ed8a3fc23ed"
   ]
 }
 ```
@@ -54,6 +55,8 @@ original application.
 The C09 entry is an additional controlled development composition for bounded
 qualification and comparison. It does not establish production acceptance,
 a completed document review, or full capability parity.
+
+The dev62 application with the dev9 ERDC integration is included for controlled live qualification, including the PDF checklist workflow. Its offline verification is recorded in [TRACER PR #124](https://github.com/nexus-research-software/nexus-tracer/pull/124).
 
 C06, C07 and C08 remain approved, and the policy ID stays `nexus-tracer-c06` so existing configurations
 continue to use the same policy. Only the composition allowlist is extended;
